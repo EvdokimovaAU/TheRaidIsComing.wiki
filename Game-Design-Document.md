@@ -63,7 +63,7 @@
 - Коричневое - зона для преград.
 - Красные линии - возможные пути врагов.
 
-[Схема игрового уровня и изображения проекта](https://drive.google.com/drive/folders/1iqLhf6QxSE_Qr3ZKvc34SMQN5NbbU-a3)
+[Схема игрового уровня и изображения проекта](https://drive.google.com/file/d/1WkAm5uX6t3q6S3YRWJqniVUqhBC1FuxW/view?usp=sharing)
 
 ---
 
