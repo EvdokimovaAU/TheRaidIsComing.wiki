@@ -14,7 +14,4 @@
 
 ### Организация разработки
 
-- [Правила работы в команде](Team-Workflow)
 - [Работа с Git, Issues и Wiki](Development-Workflow)
-- [Архитектура ИИ](AI-Architecture)
-- [Геймдизайн-документ](Game-Design-Document)
