@@ -64,7 +64,7 @@
 
 Документация описывает архитектуру и принципы реализации игровых систем.
 
-- [AI Architecture](AI-Architecture)
+- [Архитектура AI](Архитектура-AI)
 - [Construction Architecture](Construction-Architecture)
 
 ### Команда и процесс разработки
